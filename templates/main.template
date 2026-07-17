@@ -1,0 +1,13 @@
+"""
+=====================================
+{{PROJECT_NAME}}
+Versión {{VERSION}}
+=====================================
+"""
+
+def main():
+
+    print("Proyecto iniciado correctamente.")
+
+if __name__ == "__main__":
+    main()

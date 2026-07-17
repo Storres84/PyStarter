@@ -1,0 +1,7 @@
+python-dotenv
+pandas
+requests
+google-api-python-client
+sqlalchemy
+openpyxl
+matplotlib
