@@ -1,0 +1,17 @@
+{
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit",
+            "source.fixAll": "explicit"
+        }
+    },
+    "python.analysis.typeCheckingMode": "basic",
+    "python.languageServer": "Pylance",
+    "editor.renderWhitespace": "selection",
+    "editor.guides.indentation": true,
+    "editor.guides.highlightActiveIndentation": true,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true
+}

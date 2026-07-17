@@ -1,0 +1,7 @@
+Tipo	Cuándo usarlo	Ejemplo
+feat	Nueva funcionalidad	feat: add template system
+fix	Corrección de errores	fix: handle missing template
+refactor	Mejoras internas sin cambiar el comportamiento	refactor: simplify folder creation
+docs	Documentación	docs: update README
+test	Pruebas	test: add installer tests
+chore	Tareas de mantenimiento	chore: update dependencies
